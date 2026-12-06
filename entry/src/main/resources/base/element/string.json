@@ -1,0 +1,20 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "浮窗搜题"
+    },
+    {
+      "name": "screen_capture_reason",
+      "value": "点击闪控球时静默截取当前屏幕题目，用于搜题与在应用内查看记录。"
+    }
+  ]
+}
